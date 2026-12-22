@@ -1,0 +1,5 @@
+# robots.txt — شركة المهندس للعوازل
+User-agent: *
+Allow: /
+
+Sitemap: https://elmohandes-insulation.github.io/mohandes-insulation-site/sitemap.xml
