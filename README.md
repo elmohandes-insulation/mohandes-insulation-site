@@ -13,8 +13,7 @@
 حطّ الصور في `assets/img/` بالأسماء دي بالظبط:
 
 ```
-work-1.jpg  work-2.jpg  work-3.jpg
-work-4.jpg  work-5.jpg  work-6.jpg
+work-1.jpg … work-17.jpg  (صور من work-1 لـ work-17)
 ```
 
 الصفحة هتقرأها لوحدها. أي صورة ناقصة هيفضل مكانها إطار فاضي مكتوب عليه «صورة من شغلنا»،
